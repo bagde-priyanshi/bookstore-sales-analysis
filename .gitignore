@@ -1,0 +1,23 @@
+# Generated database
+bookstore.db
+
+# Generated charts
+*.png
+
+# Generated report
+pageturner_bookstore_sales_report.txt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Mac system files
+.DS_Store
+
+# VS Code settings
+.vscode/
+
+# Virtual environments
+venv/
+env/
